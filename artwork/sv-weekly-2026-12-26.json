@@ -1,0 +1,14 @@
+{
+  "tree-ring-synchrony": {
+    "path": "2026-12-26/forest-rings.png",
+    "sha256": "084c5ee9f3800924b590983f123d6223dd13ea950d2bde81befef71560195829"
+  },
+  "printed-titanium-defects": {
+    "path": "2026-12-26/printed-titanium.png",
+    "sha256": "03e04fce8562c6819008f050db9df5f036eb59ace054bdde60ea5842c7e011f8"
+  },
+  "barrier-island-outwash": {
+    "path": "2026-12-26/barrier-island.png",
+    "sha256": "dc51ecb452122a63d5558f9d38f61abcdfd1069ebc3c99ba31247b10bf744132"
+  }
+}
